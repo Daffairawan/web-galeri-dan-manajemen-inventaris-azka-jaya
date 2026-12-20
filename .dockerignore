@@ -1,0 +1,11 @@
+/node_modules
+/vendor
+/public/build
+/public/hot
+/public/storage
+.env
+.env.backup
+.env.production
+.git
+.phpunit.cache
+*.log
