@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F7F0E2"/>
+  <rect x="24" y="24" width="552" height="402" rx="8" stroke="#795536" stroke-opacity="0.2" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="300" cy="190" r="56" fill="#F5C928" fill-opacity="0.25"/>
+  <path d="M276 205C276 185 289 166 300 158C311 166 324 185 324 205C324 218.255 313.255 229 300 229C286.745 229 276 218.255 276 205Z" fill="#56391F" fill-opacity="0.85"/>
+  <path d="M300 158V229" stroke="#F5C928" stroke-width="3" stroke-linecap="round"/>
+  <text x="300" y="284" text-anchor="middle" fill="#56391F" font-family="Georgia, serif" font-size="22" font-weight="bold">Azka Jaya</text>
+  <text x="300" y="310" text-anchor="middle" fill="#795536" font-family="sans-serif" font-size="13" letter-spacing="2">OLEH-OLEH KHAS LAMPUNG</text>
+</svg>

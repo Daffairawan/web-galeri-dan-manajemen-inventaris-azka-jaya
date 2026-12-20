@@ -1,0 +1,40 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
+class StockTransaction extends Model
+{
+    protected $fillable = [
+        'transaction_number',
+        'user_id',
+        'type',
+        'date',
+        'description',
+    ];
+
+    protected function casts(): array
+    {
+        return [
+            'date' => 'date',
+        ];
+    }
+
+    public function user(): BelongsTo
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function details(): HasMany
+    {
+        return $this->hasMany(StockTransactionDetail::class);
+    }
+
+    public function getTotalQuantityAttribute(): int
+    {
+        return (int) $this->details->sum('quantity');
+    }
+}
