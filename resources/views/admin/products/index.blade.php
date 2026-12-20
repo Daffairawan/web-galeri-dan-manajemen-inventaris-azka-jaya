@@ -101,9 +101,14 @@
         </div>
     </div>
 
-    @if($products->hasPages())
-        <div style="margin-top: 18px;">
-            {{ $products->links('components.pagination') }}
-        </div>
-    @endif
+    <div style="margin-top: 14px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <span style="font-size: 0.84rem; color: var(--aj-muted);">
+            Menampilkan <strong>{{ $products->count() }}</strong> dari <strong>{{ $products->total() }}</strong> produk
+        </span>
+        @if($products->hasPages())
+            <div>
+                {{ $products->links('components.pagination') }}
+            </div>
+        @endif
+    </div>
 @endsection

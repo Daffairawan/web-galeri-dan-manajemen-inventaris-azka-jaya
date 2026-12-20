@@ -32,7 +32,7 @@ class ProductController extends Controller
             $query->where('category_id', $categoryId);
         }
 
-        $products = $query->orderByDesc('id')->paginate(10)->withQueryString();
+        $products = $query->orderByDesc('id')->paginate(25)->withQueryString();
 
         return view('admin.products.index', compact('products', 'categories'));
     }
