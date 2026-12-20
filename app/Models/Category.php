@@ -44,6 +44,19 @@ class Category extends Model
             return asset('storage/' . $this->image);
         }
 
+        $defaults = [
+            'keripik-pisang' => 'images/cat-keripik-pisang.jpg',
+            'keripik-singkong' => 'images/cat-keripik-singkong.jpg',
+            'kopi-lampung' => 'images/cat-kopi-lampung.jpg',
+            'makanan-ringan' => 'images/cat-makanan-ringan.jpg',
+            'sambal-produk-khas' => 'images/cat-sambal.jpg',
+            'cinderamata' => 'images/cat-cinderamata.jpg',
+        ];
+
+        if (isset($defaults[$this->slug])) {
+            return asset($defaults[$this->slug]);
+        }
+
         return $this->activeProducts()->first()?->image_url ?? asset('images/cat-keripik-pisang.jpg');
     }
 }

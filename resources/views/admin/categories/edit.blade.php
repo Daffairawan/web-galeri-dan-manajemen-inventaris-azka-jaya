@@ -27,8 +27,12 @@
                 <label for="image" class="aj-label">Foto Kategori (Opsional, maks. 2MB)</label>
                 <input type="file" id="image" name="image" class="aj-input" accept="image/*">
                 @if($category->image)
-                    <div style="margin-top: 10px;">
-                        <img src="{{ asset('storage/' . $category->image) }}" alt="{{ $category->name }}" style="width: 110px; height: 74px; object-fit: cover; border-radius: 6px; border: 1px solid var(--aj-border);">
+                    <div style="margin-top: 10px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+                        <img src="{{ $category->image_url }}" alt="{{ $category->name }}" style="width: 110px; height: 74px; object-fit: cover; border-radius: 6px; border: 1px solid var(--aj-border);">
+                        <label style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.84rem; color: var(--aj-muted); cursor: pointer;">
+                            <input type="checkbox" name="reset_image" value="1" style="accent-color: var(--aj-brown);">
+                            <span>Gunakan gambar bawaan kategori</span>
+                        </label>
                     </div>
                 @endif
             </div>
