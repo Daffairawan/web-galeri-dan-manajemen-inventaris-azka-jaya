@@ -43,7 +43,7 @@ class DatabaseSeeder extends Seeder
                 'name' => 'Kopi Lampung',
                 'slug' => 'kopi-lampung',
                 'description' => 'Biji kopi robusta petik merah dari dataran tinggi Liwa dan Lampung Barat.',
-                'image' => 'images/TOKO.png',
+                'image' => 'images/cat-kopi-lampung.jpg',
             ],
             [
                 'name' => 'Makanan Ringan',

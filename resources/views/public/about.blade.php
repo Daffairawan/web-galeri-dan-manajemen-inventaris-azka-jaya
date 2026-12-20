@@ -34,7 +34,7 @@
 
         <div class="aj-container aj-about-grid">
             <div class="aj-about-frame aj-reveal is-visible">
-                <img src="{{ asset('images/cat-kopi-lampung.jpg') }}" alt="Produk Pilihan Toko Azka Jaya Lampung" class="aj-about-img">
+                <img src="{{ asset('images/TOKO.png') }}" alt="Produk Pilihan Toko Azka Jaya Lampung" class="aj-about-img">
             </div>
 
             <div class="aj-reveal is-visible">
